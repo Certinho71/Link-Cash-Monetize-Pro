@@ -1,0 +1,5 @@
+git init
+git add .
+git commit -m "Link-Cash-Monetizer Pro - initial"
+gh repo create Certinho71/Link-Cash-monetizer-pro --public --source=. --remote=origin --push
+gh release create v1.0 Link-Cash-monetizer-pro.zip --title "Link-Cash-Monetizer Pro v1.0" --notes "Pacote pronto para deploy"
